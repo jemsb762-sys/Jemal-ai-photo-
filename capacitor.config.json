@@ -1,0 +1,6 @@
+{
+  "appId": "com.jemalabdur.jemalaiphoto",
+  "appName": "Jemal AI Photo",
+  "webDir": ".",
+  "bundledWebRuntime": false
+}

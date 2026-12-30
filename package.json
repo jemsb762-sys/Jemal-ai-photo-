@@ -1,0 +1,9 @@
+{
+  "name": "jemal-ai-photo",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "vercel dev", "build": "echo 'Static PWA plus Vercel serverless API'" },
+  "dependencies": { "busboy": "^1.6.0", "replicate": "^1.0.1" },
+  "devDependencies": { "vercel": "^41.0.0" }
+}
